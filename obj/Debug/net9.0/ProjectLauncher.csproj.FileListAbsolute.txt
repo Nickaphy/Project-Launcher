@@ -1,0 +1,14 @@
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/bin/Debug/net9.0/ProjectLauncher
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/bin/Debug/net9.0/ProjectLauncher.deps.json
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/bin/Debug/net9.0/ProjectLauncher.runtimeconfig.json
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/bin/Debug/net9.0/ProjectLauncher.dll
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/bin/Debug/net9.0/ProjectLauncher.pdb
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.AssemblyInfoInputs.cache
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.AssemblyInfo.cs
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.csproj.CoreCompileInputs.cache
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.dll
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/refint/ProjectLauncher.dll
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.pdb
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.genruntimeconfig.cache
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ref/ProjectLauncher.dll
