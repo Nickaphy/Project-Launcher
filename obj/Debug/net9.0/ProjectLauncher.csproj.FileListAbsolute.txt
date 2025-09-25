@@ -12,3 +12,4 @@
 /home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.pdb
 /home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.genruntimeconfig.cache
 /home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ref/ProjectLauncher.dll
+/home/nicklas/Programming/Personal-Projects/ProjectLauncher/obj/Debug/net9.0/ProjectLauncher.sourcelink.json
